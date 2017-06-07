@@ -46,7 +46,7 @@ Upon running the app, the user receives organized data of the name, rights owner
 #### Views, View Controllers, and other Classes
 * Views
   * Movies.swift
-  * Mainstoryboard.swift
+  * Main.storyboard
 * View Controllers
   * ViewController.swift
 * Other Classes
