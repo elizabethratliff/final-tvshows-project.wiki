@@ -37,7 +37,7 @@ Upon running the app, the user receives organized data of the name, rights owner
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* sscreens
 
 #### External services
 * [list which APIs or external services will your app use?]
