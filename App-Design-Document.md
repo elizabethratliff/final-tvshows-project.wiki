@@ -22,10 +22,10 @@ Welcome to the final-project--TV-shows wiki!
 ### App Design
 
 #### Objective
-The objective of this app is to share with other users a list of my favorite TV shows to watch. Hopefully, I will introduce someone out there to a show that they will enjoy and binge watch, and finish the show as a more knowledge, wise, and better person. A user will refer to this informational app upon reaching the end of a show, when they need to be referred to a new one.
+The objective of this app is to share with other users a list of my favorite TV shows to watch. Hopefully, I will introduce someone out there to a show that they will enjoy and possibly binge watch, and finish the show as a more knowledge, wise, and better person. A user will refer to this informational app upon reaching the end of a show, when they need to be referred to a new one.
 
 #### Audience
-The audience is for anyone who watches TV, especially anyone who has a Netflix account. Since some of the shows are more violent/mature, maybe the target range is ages 15 and up.
+The audience is for anyone who watches TV, especially anyone who has a Netflix account, as most of these shows are offered on Netflix. Since some of the shows are more violent and more mature, the target range are people ages 15 and older.
 
 #### Experience
 Upon running the app, the user receives organized data of the name, rights owner, price, release date, and poster of the TV show. There is also a link to the iTunes website page advertising the show.
@@ -35,10 +35,10 @@ Upon running the app, the user receives organized data of the name, rights owner
 ---
 
 ### Technical
-* There will be a forward (increasing rank number) and backward button (decreasing rank number) to access data for the next or previous show.
+* There will be a forward (increasing rank number) and backward button (decreasing rank number) to access data for the next or previous show. There will also be a link to the displayed show's iTunes reference at the bottom of the screen.
 
 #### Screens
-* 9 screens = 1 for each TV Show with all its data.
+* There will be 9 screens total -- 1 screen for each TV Show with all its data.
 
 #### External services
 * Instead of using an API's json, I have repopulated a local file with the json data for my customized list of favorite TV shows. Each show has a link to an online poster photo and a link to its iTunes reference.
