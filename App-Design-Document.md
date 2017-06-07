@@ -35,12 +35,13 @@ Upon running the app, the user receives organized data of the name, rights owner
 ---
 
 ### Technical
+* There will be a forward (increasing rank number) and backward button (decreasing rank number) to access data for the next or previous show.
 
 #### Screens
-* sscreens
+* 9 screens = 1 for each TV Show with all its data.
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Instead of using an API's json, I have repopulated a local file with the json data for my customized list of favorite TV shows. Each show has a link to an online poster photo and a link to its iTunes reference.
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -59,6 +60,12 @@ Upon running the app, the user receives organized data of the name, rights owner
 
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+Note: my app is most similar to the Movies app.
+My overall milestones are to
+1. figure out how to reference a local file, rather than a website (api)
+2. Compile a list of my favorite TV Shows & gather all the data for them
+3. repopulate the old movies data with my favorite TV Shows
+4. customize the app (colors, fonts, layout)
 
 #### Week 1
 _planing your app_
