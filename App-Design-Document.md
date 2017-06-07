@@ -54,7 +54,14 @@ Upon running the app, the user receives organized data of the name, rights owner
   * tvshows.json (atom file)
 
 #### Data models
-* [list all Parse data models your app will need]
+* Forward button in top right corner
+* Backward button in top left corner
+* Name displayed in top text field
+* Rights Owner displayed in second text field down
+* Date Released displayed in third text field down
+* Price displayed in fourth text field down
+* Poster displayed
+* clickable iTunes reference link in bottom text field
 
 [Back to top ^](#)
 
