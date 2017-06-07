@@ -72,11 +72,9 @@ Upon running the app, the user receives organized data of the name, rights owner
 Note: my app is most similar to the Movies app.
 
 #### Week 1
-_planing your app_
 * Brainstorming for my app. Once I had finished planning, I downloaded the Movies app and began basing the structure of my app off of it
 
 #### Week 2
-_finishing a usable build_
 * Figure out how to reference a local file, rather than a website (API) -- this ended up taking up more time than expected
 
 #### Week 3
