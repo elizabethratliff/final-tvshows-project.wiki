@@ -62,24 +62,24 @@ Upon running the app, the user receives organized data of the name, rights owner
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 Note: my app is most similar to the Movies app.
 My overall milestones are to
-1. figure out how to reference a local file, rather than a website (api)
-2. Compile a list of my favorite TV Shows & gather all the data for them
-3. repopulate the old movies data with my favorite TV Shows
-4. customize the app (colors, fonts, layout)
+1. 
+2. 
+3. 
+4. 
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Figure out how to reference a local file, rather than a website (API) -- this ended up taking up more time than expected
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Compile a list of my favorite TV Shows & gather all the data for them
 
 #### Week 3
-* [goals for the week]
+* Repopulate the old movies data with my favorite TV Shows
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Customize the app (colors, fonts, layout) & adjusting restraints to what I thought was most aesthetic
 
 #### Week 5
 _starting the polish_
