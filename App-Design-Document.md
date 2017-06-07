@@ -45,11 +45,13 @@ Upon running the app, the user receives organized data of the name, rights owner
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Movies.swift
+  * ??
 * View Controllers
-  * [list all view controllers you will need]
+  * ViewController.swift
+  * ???
 * Other Classes
-  * [list any other classes you will need]
+  * tvshows.json (atom file)
 
 #### Data models
 * [list all Parse data models your app will need]
@@ -82,6 +84,5 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
-
+* App Done! Final test run throughs and continued customization
 [Back to top ^](#)
