@@ -73,7 +73,7 @@ Note: my app is most similar to the Movies app.
 
 #### Week 1
 _planing your app_
-* 
+* Brainstorming for my app. Once I had finished planning, I downloaded the Movies app and began basing the structure of my app off of it
 
 #### Week 2
 _finishing a usable build_
@@ -86,10 +86,8 @@ _finishing a usable build_
 * Repopulate the old movies data with my favorite TV Shows
 
 #### Week 5
-_starting the polish_
 * Customize the app (colors, fonts, layout) & adjusting restraints to what I thought was most aesthetic
 
 #### Week 6
-_submitting to the App Store_
 * App Done! Final test run throughs and continued customization
 [Back to top ^](#)
