@@ -61,29 +61,24 @@ Upon running the app, the user receives organized data of the name, rights owner
 ### MVP Milestones
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 Note: my app is most similar to the Movies app.
-My overall milestones are to
-1. 
-2. 
-3. 
-4. 
 
 #### Week 1
 _planing your app_
-* Figure out how to reference a local file, rather than a website (API) -- this ended up taking up more time than expected
+* 
 
 #### Week 2
 _finishing a usable build_
-* Compile a list of my favorite TV Shows & gather all the data for them
+* Figure out how to reference a local file, rather than a website (API) -- this ended up taking up more time than expected
 
 #### Week 3
-* Repopulate the old movies data with my favorite TV Shows
+* Compile a list of my favorite TV Shows & gather all the data for them
 
 #### Week 4
-* Customize the app (colors, fonts, layout) & adjusting restraints to what I thought was most aesthetic
+* Repopulate the old movies data with my favorite TV Shows
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Customize the app (colors, fonts, layout) & adjusting restraints to what I thought was most aesthetic
 
 #### Week 6
 _submitting to the App Store_
